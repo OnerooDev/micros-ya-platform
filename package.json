@@ -1,6 +1,6 @@
 {
   "name": "micros-ya-platform",
-  "private": true,
+  "private": false,
   "version": "0.1.0",
   "description": "Shared platform libraries: @micros-ya/telemetry, /mtls, /errors, /jwt, /messaging.",
   "packageManager": "pnpm@11.12.0",
