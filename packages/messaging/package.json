@@ -1,0 +1,52 @@
+{
+  "name": "@micros-ya/messaging",
+  "version": "0.1.0",
+  "description": "NATS JetStream bus + transactional outbox/inbox + event envelope.",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@micros-ya/telemetry": "workspace:*",
+    "nats": "^2.29.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "micros-ya",
+  "keywords": [
+    "microservices",
+    "nats",
+    "jetstream",
+    "outbox",
+    "inbox",
+    "saga",
+    "events",
+    "eventing"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneroodev/micros-ya-platform.git",
+    "directory": "packages/messaging"
+  },
+  "homepage": "https://github.com/oneroodev/micros-ya-platform/tree/main/packages/messaging#readme",
+  "bugs": "https://github.com/oneroodev/micros-ya-platform/issues"
+}

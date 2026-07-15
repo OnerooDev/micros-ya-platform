@@ -1,0 +1,46 @@
+{
+  "name": "@micros-ya/mtls",
+  "version": "0.1.0",
+  "description": "Mutual-TLS gRPC credentials (server + client) from env-configured CA/cert/key.",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "micros-ya",
+  "keywords": [
+    "microservices",
+    "grpc",
+    "mtls",
+    "tls",
+    "security"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneroodev/micros-ya-platform.git",
+    "directory": "packages/mtls"
+  },
+  "homepage": "https://github.com/oneroodev/micros-ya-platform/tree/main/packages/mtls#readme",
+  "bugs": "https://github.com/oneroodev/micros-ya-platform/issues"
+}

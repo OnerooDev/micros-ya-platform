@@ -1,0 +1,49 @@
+{
+  "name": "@micros-ya/jwt",
+  "version": "0.1.0",
+  "description": "ES256 JWT signing (JwtSigner) + JWKS-based verification (JwtVerifier).",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "jose": "^5.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "micros-ya",
+  "keywords": [
+    "microservices",
+    "jwt",
+    "jwks",
+    "jose",
+    "auth",
+    "es256"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneroodev/micros-ya-platform.git",
+    "directory": "packages/jwt"
+  },
+  "homepage": "https://github.com/oneroodev/micros-ya-platform/tree/main/packages/jwt#readme",
+  "bugs": "https://github.com/oneroodev/micros-ya-platform/issues"
+}

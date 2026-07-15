@@ -1,0 +1,45 @@
+{
+  "name": "@micros-ya/errors",
+  "version": "0.1.0",
+  "description": "Domain error type + gRPC status mapping helpers.",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "micros-ya",
+  "keywords": [
+    "microservices",
+    "grpc",
+    "errors",
+    "status-codes"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneroodev/micros-ya-platform.git",
+    "directory": "packages/errors"
+  },
+  "homepage": "https://github.com/oneroodev/micros-ya-platform/tree/main/packages/errors#readme",
+  "bugs": "https://github.com/oneroodev/micros-ya-platform/issues"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@micros-ya/telemetry",
+  "version": "0.1.0",
+  "description": "Structured logger (pino) + correlation-id propagation.",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint src",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "pino": "^10.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.3",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "micros-ya",
+  "keywords": [
+    "microservices",
+    "logging",
+    "pino",
+    "correlation-id",
+    "observability"
+  ],
+  "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneroodev/micros-ya-platform.git",
+    "directory": "packages/telemetry"
+  },
+  "homepage": "https://github.com/oneroodev/micros-ya-platform/tree/main/packages/telemetry#readme",
+  "bugs": "https://github.com/oneroodev/micros-ya-platform/issues"
+}
