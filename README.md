@@ -4,7 +4,7 @@ Reusable building blocks for TypeScript microservices, split into small,
 single-purpose packages so each service installs only what it uses. Framework-
 agnostic (works with NestJS, Express, plain Node).
 
-> Companion package: [`@micros-ya/rpc`](https://github.com/your-org/micros-ya-rpc)
+> Companion package: [`@micros-ya/rpc`](https://github.com/oneroodev/micros-ya-rpc)
 > — a generic typed gRPC client factory that pairs with `@micros-ya/mtls`.
 
 ## Packages
